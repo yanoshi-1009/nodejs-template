@@ -23,10 +23,15 @@
       "onFail": "error"
     }
   },
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
+  },
   "devDependencies": {
     "@cybozu/eslint-config": "26.3.0",
+    "@typescript/native": "npm:typescript@7.1.2",
     "eslint": "10.17.0",
     "prettier": "3.10.3",
-    "typescript": "7.1.2"
+    "typescript": "npm:@typescript/typescript6@6.0.2"
   }
 }
